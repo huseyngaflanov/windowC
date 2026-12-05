@@ -1,0 +1,65 @@
+# Opaque green foliage and brown bark with baked facet shading.
+
+newmtl leaf_0
+Kd 0.162745 0.303922 0.109804
+d 1.0
+
+newmtl leaf_1
+Kd 0.185994 0.347339 0.125490
+d 1.0
+
+newmtl leaf_2
+Kd 0.209244 0.390756 0.141176
+d 1.0
+
+newmtl leaf_3
+Kd 0.232493 0.434174 0.156863
+d 1.0
+
+newmtl leaf_4
+Kd 0.255742 0.477591 0.172549
+d 1.0
+
+newmtl leaf_5
+Kd 0.278992 0.521008 0.188235
+d 1.0
+
+newmtl leaf_6
+Kd 0.302241 0.564426 0.203922
+d 1.0
+
+newmtl leaf_7
+Kd 0.325490 0.607843 0.219608
+d 1.0
+
+newmtl bark_0
+Kd 0.247059 0.156863 0.084314
+d 1.0
+
+newmtl bark_1
+Kd 0.282353 0.179272 0.096359
+d 1.0
+
+newmtl bark_2
+Kd 0.317647 0.201681 0.108403
+d 1.0
+
+newmtl bark_3
+Kd 0.352941 0.224090 0.120448
+d 1.0
+
+newmtl bark_4
+Kd 0.388235 0.246499 0.132493
+d 1.0
+
+newmtl bark_5
+Kd 0.423529 0.268908 0.144538
+d 1.0
+
+newmtl bark_6
+Kd 0.458824 0.291317 0.156583
+d 1.0
+
+newmtl bark_7
+Kd 0.494118 0.313725 0.168627
+d 1.0

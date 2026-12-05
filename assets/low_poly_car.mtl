@@ -1,0 +1,20 @@
+# Diffuse RGB colors; all materials are opaque.
+newmtl body_red
+Kd 0.80 0.08 0.10
+d 1.0
+
+newmtl glass_blue
+Kd 0.20 0.48 0.68
+d 1.0
+
+newmtl tire_black
+Kd 0.06 0.07 0.08
+d 1.0
+
+newmtl wheel_silver
+Kd 0.72 0.76 0.80
+d 1.0
+
+newmtl underbody_dark
+Kd 0.12 0.14 0.16
+d 1.0

@@ -1,0 +1,321 @@
+# Opaque palette with baked facet shading for the software renderer.
+
+newmtl paint_0
+Kd 0.044863 0.358902 0.360941
+d 1.0
+
+newmtl paint_1
+Kd 0.050779 0.406230 0.408538
+d 1.0
+
+newmtl paint_2
+Kd 0.056695 0.453557 0.456134
+d 1.0
+
+newmtl paint_3
+Kd 0.062611 0.500885 0.503731
+d 1.0
+
+newmtl paint_4
+Kd 0.068527 0.548213 0.551328
+d 1.0
+
+newmtl paint_5
+Kd 0.074443 0.595541 0.598924
+d 1.0
+
+newmtl paint_6
+Kd 0.080359 0.642868 0.646521
+d 1.0
+
+newmtl paint_7
+Kd 0.086275 0.690196 0.694118
+d 1.0
+
+newmtl glass_0
+Kd 0.048941 0.124392 0.175373
+d 1.0
+
+newmtl glass_1
+Kd 0.055395 0.140796 0.198499
+d 1.0
+
+newmtl glass_2
+Kd 0.061849 0.157199 0.221625
+d 1.0
+
+newmtl glass_3
+Kd 0.068303 0.173602 0.244751
+d 1.0
+
+newmtl glass_4
+Kd 0.074756 0.190006 0.267877
+d 1.0
+
+newmtl glass_5
+Kd 0.081210 0.206409 0.291003
+d 1.0
+
+newmtl glass_6
+Kd 0.087664 0.222812 0.314129
+d 1.0
+
+newmtl glass_7
+Kd 0.094118 0.239216 0.337255
+d 1.0
+
+newmtl rubber_0
+Kd 0.059137 0.065255 0.077490
+d 1.0
+
+newmtl rubber_1
+Kd 0.066936 0.073860 0.087709
+d 1.0
+
+newmtl rubber_2
+Kd 0.074734 0.082465 0.097927
+d 1.0
+
+newmtl rubber_3
+Kd 0.082532 0.091070 0.108146
+d 1.0
+
+newmtl rubber_4
+Kd 0.090331 0.099675 0.118364
+d 1.0
+
+newmtl rubber_5
+Kd 0.098129 0.108280 0.128583
+d 1.0
+
+newmtl rubber_6
+Kd 0.105927 0.116885 0.138801
+d 1.0
+
+newmtl rubber_7
+Kd 0.113725 0.125490 0.149020
+d 1.0
+
+newmtl carbon_0
+Kd 0.069333 0.085647 0.099922
+d 1.0
+
+newmtl carbon_1
+Kd 0.078476 0.096941 0.113098
+d 1.0
+
+newmtl carbon_2
+Kd 0.087619 0.108235 0.126275
+d 1.0
+
+newmtl carbon_3
+Kd 0.096762 0.119529 0.139451
+d 1.0
+
+newmtl carbon_4
+Kd 0.105905 0.130824 0.152627
+d 1.0
+
+newmtl carbon_5
+Kd 0.115048 0.142118 0.165804
+d 1.0
+
+newmtl carbon_6
+Kd 0.124190 0.153412 0.178980
+d 1.0
+
+newmtl carbon_7
+Kd 0.133333 0.164706 0.192157
+d 1.0
+
+newmtl alloy_0
+Kd 0.389490 0.430275 0.444549
+d 1.0
+
+newmtl alloy_1
+Kd 0.440852 0.487014 0.503171
+d 1.0
+
+newmtl alloy_2
+Kd 0.492213 0.543754 0.561793
+d 1.0
+
+newmtl alloy_3
+Kd 0.543574 0.600493 0.620415
+d 1.0
+
+newmtl alloy_4
+Kd 0.594936 0.657232 0.679036
+d 1.0
+
+newmtl alloy_5
+Kd 0.646297 0.713972 0.737658
+d 1.0
+
+newmtl alloy_6
+Kd 0.697658 0.770711 0.796280
+d 1.0
+
+newmtl alloy_7
+Kd 0.749020 0.827451 0.854902
+d 1.0
+
+newmtl brake_0
+Kd 0.487373 0.157020 0.091765
+d 1.0
+
+newmtl brake_1
+Kd 0.551641 0.177725 0.103866
+d 1.0
+
+newmtl brake_2
+Kd 0.615910 0.198431 0.115966
+d 1.0
+
+newmtl brake_3
+Kd 0.680179 0.219137 0.128067
+d 1.0
+
+newmtl brake_4
+Kd 0.744448 0.239843 0.140168
+d 1.0
+
+newmtl brake_5
+Kd 0.808717 0.260549 0.152269
+d 1.0
+
+newmtl brake_6
+Kd 0.872986 0.281255 0.164370
+d 1.0
+
+newmtl brake_7
+Kd 0.937255 0.301961 0.176471
+d 1.0
+
+newmtl headlight_0
+Kd 0.460863 0.509804 0.520000
+d 1.0
+
+newmtl headlight_1
+Kd 0.521636 0.577031 0.588571
+d 1.0
+
+newmtl headlight_2
+Kd 0.582409 0.644258 0.657143
+d 1.0
+
+newmtl headlight_3
+Kd 0.643182 0.711485 0.725714
+d 1.0
+
+newmtl headlight_4
+Kd 0.703955 0.778711 0.794286
+d 1.0
+
+newmtl headlight_5
+Kd 0.764728 0.845938 0.862857
+d 1.0
+
+newmtl headlight_6
+Kd 0.825501 0.913165 0.931429
+d 1.0
+
+newmtl headlight_7
+Kd 0.886275 0.980392 1.000000
+d 1.0
+
+newmtl taillight_0
+Kd 0.520000 0.079529 0.130510
+d 1.0
+
+newmtl taillight_1
+Kd 0.588571 0.090017 0.147720
+d 1.0
+
+newmtl taillight_2
+Kd 0.657143 0.100504 0.164930
+d 1.0
+
+newmtl taillight_3
+Kd 0.725714 0.110992 0.182140
+d 1.0
+
+newmtl taillight_4
+Kd 0.794286 0.121479 0.199350
+d 1.0
+
+newmtl taillight_5
+Kd 0.862857 0.131966 0.216560
+d 1.0
+
+newmtl taillight_6
+Kd 0.931429 0.142454 0.233770
+d 1.0
+
+newmtl taillight_7
+Kd 1.000000 0.152941 0.250980
+d 1.0
+
+newmtl amber_0
+Kd 0.520000 0.354824 0.083608
+d 1.0
+
+newmtl amber_1
+Kd 0.588571 0.401613 0.094633
+d 1.0
+
+newmtl amber_2
+Kd 0.657143 0.448403 0.105658
+d 1.0
+
+newmtl amber_3
+Kd 0.725714 0.495193 0.116683
+d 1.0
+
+newmtl amber_4
+Kd 0.794286 0.541983 0.127709
+d 1.0
+
+newmtl amber_5
+Kd 0.862857 0.588773 0.138734
+d 1.0
+
+newmtl amber_6
+Kd 0.931429 0.635563 0.149759
+d 1.0
+
+newmtl amber_7
+Kd 1.000000 0.682353 0.160784
+d 1.0
+
+newmtl chrome_0
+Kd 0.452706 0.479216 0.489412
+d 1.0
+
+newmtl chrome_1
+Kd 0.512403 0.542409 0.553950
+d 1.0
+
+newmtl chrome_2
+Kd 0.572101 0.605602 0.618487
+d 1.0
+
+newmtl chrome_3
+Kd 0.631798 0.668796 0.683025
+d 1.0
+
+newmtl chrome_4
+Kd 0.691496 0.731989 0.747563
+d 1.0
+
+newmtl chrome_5
+Kd 0.751193 0.795182 0.812101
+d 1.0
+
+newmtl chrome_6
+Kd 0.810891 0.858375 0.876639
+d 1.0
+
+newmtl chrome_7
+Kd 0.870588 0.921569 0.941176
+d 1.0
